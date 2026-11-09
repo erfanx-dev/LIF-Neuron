@@ -1,0 +1,10 @@
+Compiling SystemVerilog files with iverilog...
+iverilog -g2012 -o sim/design.vvp src/datapath/ALU.sv src/datapath/counter_3Bit.sv src/datapath/dff.sv src/datapath/mux2to1.sv src/datapath/mux4to1.sv src/datapath/Register_12bit.sv src/datapath/Register_8bit.sv src/datapath/rom.sv  tb/datapath_tb/mux4to1_tb.sv
+Running simulation...
+vvp sim/design.vvp
+[Select 0] PASSED
+[Select 1] PASSED
+[Select 2] PASSED
+[Select 3] PASSED
+--- MUX4to1 Tests Completed ---
+tb/datapath_tb/mux4to1_tb.sv:24: $finish called at 4000 (1ps)

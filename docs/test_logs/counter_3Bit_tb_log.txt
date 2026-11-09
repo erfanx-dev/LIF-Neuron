@@ -1,0 +1,22 @@
+Compiling SystemVerilog files with iverilog...
+iverilog -g2012 -o sim/design.vvp src/datapath/ALU.sv src/datapath/counter_3Bit.sv src/datapath/dff.sv src/datapath/mux2to1.sv src/datapath/mux4to1.sv src/datapath/Register_12bit.sv src/datapath/Register_8bit.sv src/datapath/rom.sv  tb/datapath_tb/counter_3Bit_tb.sv
+Running simulation...
+vvp sim/design.vvp
+VCD info: dumpfile sim/waveform.vcd opened for output.
+--- Starting 3-Bit Counter Tests ---
+[TEST 1] Reset PASSED
+Counting up...
+  -> count: 1, carry: 0
+  -> count: 2, carry: 0
+  -> count: 3, carry: 0
+  -> count: 4, carry: 0
+  -> count: 5, carry: 0
+  -> count: 6, carry: 0
+  -> count: 7, carry: 0
+[TEST 2] Count to 7 PASSED
+[TEST 3] Carry/Overflow PASSED (Count=0, Carry=1)
+[TEST 4] Carry Clear PASSED (Count=1, Carry=0)
+[TEST 5] Hold PASSED (Count remained 1)
+[TEST 6] Sync Init PASSED
+--- All Counter Tests Completed ---
+tb/datapath_tb/counter_3Bit_tb.sv:67: $finish called at 120000 (1ps)

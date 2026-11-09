@@ -1,0 +1,7 @@
+Compiling SystemVerilog files with iverilog...
+iverilog -g2012 -o sim/design.vvp src/datapath/ALU.sv src/datapath/counter_3Bit.sv src/datapath/dff.sv src/datapath/mux2to1.sv src/datapath/mux4to1.sv src/datapath/Register_12bit.sv src/datapath/Register_8bit.sv src/datapath/rom.sv  tb/datapath_tb/mux2to1_tb.sv
+Running simulation...
+vvp sim/design.vvp
+MUX2to1 Sel 0 PASSED
+MUX2to1 Sel 1 PASSED
+tb/datapath_tb/mux2to1_tb.sv:20: $finish called at 2000 (1ps)

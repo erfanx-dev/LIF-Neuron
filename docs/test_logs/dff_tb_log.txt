@@ -1,0 +1,11 @@
+Compiling SystemVerilog files with iverilog...
+iverilog -g2012 -o sim/design.vvp src/datapath/ALU.sv src/datapath/counter_3Bit.sv src/datapath/dff.sv src/datapath/mux2to1.sv src/datapath/mux4to1.sv src/datapath/Register_12bit.sv src/datapath/Register_8bit.sv src/datapath/rom.sv  tb/datapath_tb/dff_tb.sv
+Running simulation...
+vvp sim/design.vvp
+VCD info: dumpfile sim/waveform.vcd opened for output.
+--- Starting DFF Tests ---
+[TEST 1] DFF Reset PASSED
+[TEST 2] DFF Load 1 PASSED
+[TEST 3] DFF Load 0 PASSED
+--- DFF Tests Completed ---
+tb/datapath_tb/dff_tb.sv:51: $finish called at 30000 (1ps)

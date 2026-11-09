@@ -1,0 +1,12 @@
+Compiling SystemVerilog files with iverilog...
+iverilog -g2012 -o sim/design.vvp src/datapath/ALU.sv src/datapath/counter_3Bit.sv src/datapath/dff.sv src/datapath/mux2to1.sv src/datapath/mux4to1.sv src/datapath/Register_12bit.sv src/datapath/Register_8bit.sv src/datapath/rom.sv  tb/datapath_tb/Register_12Bit_tb.sv
+Running simulation...
+vvp sim/design.vvp
+VCD info: dumpfile sim/waveform.vcd opened for output.
+--- Starting REG12 Tests ---
+[TEST 1] Reset PASSED
+[TEST 2] Load PASSED
+[TEST 3] Hold PASSED
+[TEST 4] Init PASSED
+--- All REG12 Tests Completed ---
+tb/datapath_tb/Register_12Bit_tb.sv:57: $finish called at 40000 (1ps)

@@ -1,0 +1,92 @@
+$date
+	Sat Nov  7 15:55:33 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module alu_tb $end
+$var wire 1 ! Zero $end
+$var wire 12 " Result [11:0] $end
+$var reg 12 # A [11:0] $end
+$var reg 2 $ ALUControl [1:0] $end
+$var reg 12 % B [11:0] $end
+$scope module dut $end
+$var wire 12 & A [11:0] $end
+$var wire 2 ' ALUControl [1:0] $end
+$var wire 12 ( B [11:0] $end
+$var reg 12 ) Result [11:0] $end
+$var reg 1 ! Zero $end
+$upscope $end
+$scope task check_result $end
+$var reg 12 * expected [11:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+bx *
+b1111 )
+b101 (
+b0 '
+b1010 &
+b101 %
+b0 $
+b1010 #
+b1111 "
+0!
+$end
+#10000
+b1111 *
+#11000
+b101 "
+b101 )
+b1 $
+b1 '
+#21000
+b101 *
+#22000
+b100 "
+b100 )
+b10 $
+b10 '
+b0 %
+b0 (
+b10000 #
+b10000 &
+#32000
+b100 *
+#33000
+b111111111100 "
+b111111111100 )
+b111111110000 #
+b111111110000 &
+#43000
+b111111111100 *
+#44000
+b1 "
+b1 )
+b11 $
+b11 '
+b101 %
+b101 (
+b1010 #
+b1010 &
+#54000
+b1 *
+#55000
+1!
+b0 "
+b0 )
+b1010 %
+b1010 (
+b101 #
+b101 &
+#65000
+b0 *
+#66000
